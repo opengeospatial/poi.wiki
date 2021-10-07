@@ -1,8 +1,8 @@
 This is where the PoI use cases catalog will be maintained
 
 
-|  column A |  column B |  column C |  column D |  column E |
+|  ID |  Name |  column C |  column D |  column E |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  1 |   |   |   |   |
+| 2  |   |   |   |   |
+| 3  |   |   |   |   |
