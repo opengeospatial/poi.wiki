@@ -5,4 +5,4 @@ This is where the PoI use cases catalog will be maintained
 |---|---|---|---|---|---|
 |  1 |  Construction |  Consuming PoIs |   |   |  Jaci, Timo |
 | 2  |  EV Charging Stations |   Consuming PoIs|   |   |   |
-| 3  |   |   |   |   |   |
+| 3  |  Indoor Navigation |   |   |   | Sisi  |
