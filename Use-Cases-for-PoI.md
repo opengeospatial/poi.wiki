@@ -1,8 +1,8 @@
 This is where the PoI use cases catalog will be maintained
 
 
-|  ID |  Name |  column C |  column D | column D |source (who?) |
+|  ID |  Name |  "Master" Use Case |  column D | column E |source (who?) |
 |---|---|---|---|---|---|
-|  1 |   |   |   |   |   |
-| 2  |   |   |   |   |   |
+|  1 |  Construction |  Consuming PoIs |   |   |   |
+| 2  |  EV Charging |   Consuming PoIs|   |   |   |
 | 3  |   |   |   |   |   |
