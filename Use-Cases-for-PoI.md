@@ -1,9 +1,9 @@
 This is where the PoI use cases catalog will be maintained
 
 
-|  ID |  Name |  "Master" Use Case |  column D | References |source (who?) |
+|  ID |  Name |  "Master" Use Case |  Service examples | References |source (who?) |
 |---|---|---|---|---|---|
-|  1 |  Construction | Last mile logistics, temporary pickup points |   |   |  Jaci, Timo |
+|  1 |  Construction | Last mile logistics, temporary pickup points | [LoSaDa Helsinki](https://forumvirium.fi/en/logistics-accessibility-data-better-transport-services-with-data/) |   |  Jaci, Timo |
 | 2  |  EV Charging Stations |   |   |   |  Timo |
 | 3  |  Indoor Navigation |   |   |   | Sisi  |
 | 4  |  Retail |   |   |   |   |
@@ -18,6 +18,6 @@ Healthcare: patients, physicians, hospitals, asset monitoring, asset management 
 
 Public Safety, Disaster management, Emergency management, first responders, infrastructure, perception of safety (Open 311 standard)
 
-###### References
+#### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
