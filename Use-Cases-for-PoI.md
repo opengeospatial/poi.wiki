@@ -18,6 +18,13 @@ Healthcare: patients, physicians, hospitals, asset monitoring, asset management 
 
 Public Safety, Disaster management, Emergency management, first responders, infrastructure, perception of safety (Open 311 standard)
 
+#### User Stories
+
+1.1 As a LOGISTICS COORDINATOR, I need a way to define the unloading locations the delivery vehicles will use
+1.2 As a LOGISTICS COORDINATOR, I need to be able to define the access routes to and from the site and share with logistics operators
+
+5.1 As an EMERGENCY RESPONDER, I need to know the best possible or prioritized route to the incident 
+
 #### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
