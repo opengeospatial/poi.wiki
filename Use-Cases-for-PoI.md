@@ -26,6 +26,18 @@ Public Safety, Disaster management, Emergency management, first responders, infr
 
 5.1 As an EMERGENCY RESPONDER, I need to know the best possible or prioritized route to the incident 
 
+#### User Stories (Koen De Baets)
+As a government agency, I want to publish spatial information of different types/themes as points with a set of generic attributes, so that the information can be easily used and viewed on a map.
+
+As an emergency planner of a city, I need to know which childcare facilities are within a perimeter of the affected area in case of a calamity
+
+As a master builder, I need poi’s of different types to create a tool for local authorities to support a more sustainable and better use of space
+
+As a …, I want to search interesting places by name/address
+
+As a …, I want to know all interesting places (eg sport and tourist accommodation) within a certain radius of my location
+
+
 #### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
