@@ -26,7 +26,8 @@ Public Safety, Disaster management, Emergency management, first responders, infr
 
 5.1 As an EMERGENCY RESPONDER, I need to know the best possible or prioritized route to the incident 
 
-#### User Stories (Koen De Baets)
+#### User Stories 
+(source: Koen De Baets)
 As a government agency, I want to publish spatial information of different types/themes as points with a set of generic attributes, so that the information can be easily used and viewed on a map.
 
 As an emergency planner of a city, I need to know which childcare facilities are within a perimeter of the affected area in case of a calamity
