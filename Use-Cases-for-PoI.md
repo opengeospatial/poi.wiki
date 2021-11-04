@@ -38,6 +38,8 @@ Public Safety, Disaster management, Emergency management, first responders, infr
 
 As a health care company, I need to aggregate the many attributes (location, medication availability, hours of operation) of the hospitals in xxx region to ensure access for my 'users'. 
 
+To do: Integrate or discuss how to include in user stories and use cases the concept of "CONFLATION" (definition: aggregation of data sets from many different sources)
+
 #### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
