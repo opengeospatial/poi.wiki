@@ -26,16 +26,15 @@ Public Safety, Disaster management, Emergency management, first responders, infr
 
 5.1 As an EMERGENCY RESPONDER, I need to know the best possible or prioritized route to the incident 
 
-(source: Koen De Baets)
-As a government agency, I want to publish spatial information of different types/themes as points with a set of generic attributes, so that the information can be easily used and viewed on a map.
+- As a government agency, I want to publish spatial information of different types/themes as points with a set of generic attributes, so that the information can be easily used and viewed on a map. (source: Koen De Baets)
 
-As an emergency planner of a city, I need to know which childcare facilities are within a perimeter of the affected area in case of a calamity
+- As an emergency planner of a city, I need to know which childcare facilities are within a perimeter of the affected area in case of a calamity (source: Koen De Baets)
 
-As a master builder, I need poi’s of different types to create a tool for local authorities to support a more sustainable and better use of space
+- As a master builder, I need poi’s of different types to create a tool for local authorities to support a more sustainable and better use of space (source: Koen De Baets)
 
-As a …, I want to search interesting places by name/address
+- As a …, I want to search interesting places by name/address (source: Koen De Baets)
 
-As a …, I want to know all interesting places (eg sport and tourist accommodation) within a certain radius of my location
+- As a …, I want to know all interesting places (eg sport and tourist accommodation) within a certain radius of my location (source: Koen De Baets)
 
 As a health care company, I need to aggregate the many attributes (location, medication availability, hours of operation) of the hospitals in xxx region to ensure access for my 'users'. 
 
