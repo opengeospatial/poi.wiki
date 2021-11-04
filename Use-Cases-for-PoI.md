@@ -40,6 +40,16 @@ As a health care company, I need to aggregate the many attributes (location, med
 
 To do: Integrate or discuss how to include in user stories and use cases the concept of "CONFLATION" (definition: aggregation of data sets from many different sources)
 
+#### Capabilities Users Need
+
+What is it that the users need to achieve their goals (above)?
+
+The goal of this section/process is to have a common (generic) set of capabilities that can be used by a wide variety of users and use cases.
+
+#### User Requirements
+
+This is where we can capture the detailed requirements.
+
 #### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
