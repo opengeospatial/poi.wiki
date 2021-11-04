@@ -37,6 +37,7 @@ As a …, I want to search interesting places by name/address
 
 As a …, I want to know all interesting places (eg sport and tourist accommodation) within a certain radius of my location
 
+As a health care company, I need to aggregate the many attributes (location, medication availability, hours of operation) of the hospitals in xxx region to ensure access for my 'users'. 
 
 #### References
 
