@@ -5,7 +5,7 @@ This is where the PoI use cases catalog will be maintained
 |---|---|---|---|---|---|
 |  1 |  Construction | Last mile logistics, temporary pickup points | [LoSaDa Helsinki](https://forumvirium.fi/en/logistics-accessibility-data-better-transport-services-with-data/) |   |  Jaci, Timo |
 | 2  |  EV Charging Stations |   |   |   |  Timo |
-| 3  |  Indoor Navigation |   |   |   | Sisi  |
+| 3  |  Indoor Navigation |   |   | [2]  | Sisi  |
 | 4  |  Retail |   |   |   |   |
 | 5  |  Public Safety | First responders  |   | [1] |   |
 | 6  |  Traffic |   |   |   |   |
@@ -41,3 +41,5 @@ As a health care company, I need to aggregate the many attributes (location, med
 #### References
 
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
+
+[2] http://docs.opengeospatial.org/per/18-089.html
