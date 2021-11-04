@@ -1,7 +1,7 @@
 This is where the PoI use cases catalog will be maintained
 
 
-|  ID |  Name |  "Master" Use Case |  Service examples | References |source (who?) |
+|  ID |  Name |  "Master" Use Case |  Related projects, services | References |source (who?) |
 |---|---|---|---|---|---|
 |  1 |  Construction | Last mile logistics, temporary pickup points | [LoSaDa Helsinki](https://forumvirium.fi/en/logistics-accessibility-data-better-transport-services-with-data/) |   |  Jaci, Timo |
 | 2  |  EV Charging Stations |   |   |   |  Timo |
