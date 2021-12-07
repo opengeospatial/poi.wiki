@@ -105,3 +105,5 @@ Chuck: Underlying foundation of the POI standard is under development.
 A POI could also be a moving object, which brings in a whole other set of geometries. 
 
 Matt: raises a whole other raft of issues.
+
+Chuck: Let's generate a transcript from recording and extract useful bits.
