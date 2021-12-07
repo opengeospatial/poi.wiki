@@ -93,9 +93,15 @@ How does POI connect with Digital Twin concepts and standards? Does a Digital Tw
 
 Alex: are we over complicating? Should we not be looking for examples of POI, then collating them into themes, then looking at where the themes come from? Are we trying to identify the "master" use case too early? Have a wide Troll of what people would like to see as POI, items that are recognized as POI, then classify them into themes, identify the master use case. 
 
-Joetta Kreck: I work for Army Geospatial Center. New to this work. One of the use cases we have is simplified situation awareness. Copmlex data models. Sometimes a challenge to get down to user level. Sometimes people need positional validation. I think I'm "here" and this is what's around me. 
+Joetta Kreck: I work for Army Geospatial Center. New to this work (POI SWG). One of the use cases we have is simplified situation awareness. We have complex data models. Sometimes a challenge to get down to user level. Sometimes people need positional validation. I think I'm "here" and this is what's around me. 
 
 Looking at it from the other side: what are the things a community needs to collect and those become POIs. 
 Earlier question: how you interact with POI (what things are PoI?), could be anything, dependent on user community requirements. In terms of looking (macro level: power grid) but if looking from a different perspective: plugs and outlets. So, many levels, build in an element of extensibility while keeping simplicity. 
 
+Nazih: Time, in the case of emergency, a POI could be an open space, but later (another point in time) it could be another type of space. 
 
+Chuck: Underlying foundation of the POI standard is under development. 
+
+A POI could also be a moving object, which brings in a whole other set of geometries. 
+
+Matt: raises a whole other raft of issues.
