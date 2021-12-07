@@ -4,13 +4,14 @@ This is where the PoI use cases catalog will be maintained
 |  ID |  Name |  "Master" Use Case |  Related projects, services | References |source (who?) |
 |---|---|---|---|---|---|
 |  1 |  Construction | Last mile logistics, temporary pickup points | [LoSaDa Helsinki](https://forumvirium.fi/en/logistics-accessibility-data-better-transport-services-with-data/) |   |  Jaci, Timo |
-| 2  |  EV Charging Stations |   |   |   |  Timo |
+| 2  |  EV Charging Stations |  Parts of Electric Grid |   |   |  Timo |
 | 3  |  Indoor Navigation |   |   | [2]  | Sisi  |
 | 4  |  Retail |   |   |   |   |
 | 5  |  Public Safety | First responders  |   | [1] |   |
 | 6  |  Traffic |   |   |   |   |
 | 7  |  Facility Management |   |   |   | Sisi  |
-| 8  |   |   |   |   |   |
+| 8  |  Dial Before Digging |   |   |   | MUDDI SWG  |
+| 9  |   |   |   |   |   |
 
 Logistics: containers, ports, ships, planes, 
 
@@ -55,3 +56,29 @@ This is where we can capture the detailed requirements.
 [1] https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf
 
 [2] http://docs.opengeospatial.org/per/18-089.html
+
+December 7: 
+Contributed by Nazih Fino: Navigation/public safety use case: AR escape route (evacuation) providing directions based on orientation and position. 
+
+Matt: seen examples presented (Sisi's team) showing first responders to enter and navigate safely in a building. Inverse of the evacuation use case. 
+
+Alex: MUDDY SWG is working on definition for underground data. A lot of information that use cases will be needing will be defined in the MUDDY spec. Initial draft spec is under development based on one use case: excavation.
+
+What do you need to know about what's in the ground when excavating? 
+A: utilities (gas, electric, etc)
+Not just currently active infrastructure, but also dormant or expired assets. 
+
+Will start with sparse data set, but the idea is to allow people to share data in a coherent manner. 
+
+Chuck: back in 911, data was stovepiped or not available to first responders. 
+
+Alex: initial testing is happening in NYC. In UK, we have profile of the new version in NUOR (new underground Operations ??)
+
+Chuck: need to make sure that we do not create stovepipes. the MUDDI data has to interact with BIM and POI and everything else. 
+
+Christine asks if there's a user "story" that we can include? 
+
+A POI SWG member should join the MUDDI SWG to cross-pollinate. Nazih Fino volunteers 
+
+Q: Is a buried gas line a POI? 
+A: a segment is a POI
