@@ -4,7 +4,7 @@ This is where the PoI use cases catalog will be maintained
 |  ID |  Name |  "Master" Use Case |  Related projects, services | References |source (who?) |
 |---|---|---|---|---|---|
 |  1 |  Construction | Last mile logistics, temporary pickup points | [LoSaDa Helsinki](https://forumvirium.fi/en/logistics-accessibility-data-better-transport-services-with-data/) |   |  Jaci, Timo |
-| 2  |  EV Charging Stations |  Parts of Electric Grid |   |   |  Timo |
+| 2  |  EV Charging Stations |  Parts of Energy Grid (any size) |   |   |  Timo |
 | 3  |  Indoor Navigation |   |   | [2]  | Sisi  |
 | 4  |  Retail |   |   |   |   |
 | 5  |  Public Safety | First responders  |   | [1] |   |
@@ -82,3 +82,20 @@ A POI SWG member should join the MUDDI SWG to cross-pollinate. Nazih Fino volunt
 
 Q: Is a buried gas line a POI? 
 A: a segment is a POI
+
+EV Charging Stations: Parts of the energy grid
+Q: does one need to have POI describe the entire energy grid or only the connection point to which the EV charging station is attached?
+Matt: are we talking about a POI as the point with which we interact with a system or are we trying to describe data without interaction potential? 
+
+If we approach the question as the interaction/connection point as the POI, we don't need to have defined the entire grip. 
+
+How does POI connect with Digital Twin concepts and standards? Does a Digital Twin have a huge number of POIs? 
+
+Alex: are we over complicating? Should we not be looking for examples of POI, then collating them into themes, then looking at where the themes come from? Are we trying to identify the "master" use case too early? Have a wide Troll of what people would like to see as POI, items that are recognized as POI, then classify them into themes, identify the master use case. 
+
+Joetta Kreck: I work for Army Geospatial Center. New to this work. One of the use cases we have is simplified situation awareness. Copmlex data models. Sometimes a challenge to get down to user level. Sometimes people need positional validation. I think I'm "here" and this is what's around me. 
+
+Looking at it from the other side: what are the things a community needs to collect and those become POIs. 
+Earlier question: how you interact with POI (what things are PoI?), could be anything, dependent on user community requirements. In terms of looking (macro level: power grid) but if looking from a different perspective: plugs and outlets. So, many levels, build in an element of extensibility while keeping simplicity. 
+
+
