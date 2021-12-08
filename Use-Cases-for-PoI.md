@@ -72,7 +72,7 @@ Will start with sparse data set, but the idea is to allow people to share data i
 
 Chuck: back in 911, data was stovepiped or not available to first responders. 
 
-Alex: initial testing is happening in NYC. In UK, we have profile of the new version in NUOR (new underground Operations ??)
+Alex: initial testing is happening in NYC. In UK, we have profile of the new version in NUAR (new underground Apparatus Register)
 
 Chuck: need to make sure that we do not create stovepipes. the MUDDI data has to interact with BIM and POI and everything else. 
 
