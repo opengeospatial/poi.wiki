@@ -1,0 +1,35 @@
+Start here!
+
+See Terms in previous standard section 4
+
+Glossary = terms we want to have used consistently but not key concepts of the standard. Common to move a term between sections, depending on what are defined to be critical concepts
+
+See other OGC standards for glossaries? 
+- 
+
+See W3C use cases (for commonly used terms):
+- https://github.com/w3c/wot-usecases
+
+- https://www.w3.org/TR/did-use-cases/#requirements
+
+- https://www.w3.org/TR/sdw-ucr/
+
+- users/stakeholders
+[From W3C] The following stakeholders and actors were identified when the use cases have been collected and requirements were identified. Note that these stakeholders and roles may overlap in some use cases.
+
+* device owners
+* device user
+* cloud provider
+* service provider
+* device manufacturer
+* gateway manufacturer
+* identity provider
+* directory service operator
+
+- terms used in requirements
+- 
+
+Note: If you have an authoritative source for a term, by all means, cite the source (e.g., another standard)!
+
+
+Points of Interest: see charter and the previous standard
