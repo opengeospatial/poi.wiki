@@ -102,6 +102,8 @@ Nazih: Time, in the case of emergency, a POI could be an open space, but later (
 
 Chuck: Underlying foundation of the POI standard is under development. 
 
+Christine: For the Indoor Navigation and First Responders' use cases, please check this NIST engineering report https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1648.pdf 
+
 A POI could also be a moving object, which brings in a whole other set of geometries. 
 
 Matt: raises a whole other raft of issues.
