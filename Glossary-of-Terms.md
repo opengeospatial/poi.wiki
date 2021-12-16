@@ -37,4 +37,6 @@ This is the folder in which the UML data dictionary is found: https://github.com
 
 Points of Interest: see charter and the previous standard
 
-Perhaps also review the terms and definitions in the previous standard https://github.com/opengeospatial/poi/blob/main/21_049_Points_of_Interest_Spec/sections/clause_7_normative_text.adoc 
+Perhaps also review the terms and definitions in the previous standard 
+Viewable with your web browser here https://www.w3.org/2010/POI/documents/Core/core-20111216.html#terminology
+and in GitHub here https://github.com/opengeospatial/poi/blob/main/21_049_Points_of_Interest_Spec/sections/clause_7_normative_text.adoc 
