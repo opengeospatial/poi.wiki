@@ -31,5 +31,6 @@ See W3C use cases (for commonly used terms):
 
 Note: If you have an authoritative source for a term, by all means, cite the source (e.g., another standard)!
 
+Data Dictionary is generated as part of the standard. So, in order to get 100% consistency with use cases and requirements, "we" (Chuck) could generate a "flavor" of the data dictionary for this glossary.
 
 Points of Interest: see charter and the previous standard
