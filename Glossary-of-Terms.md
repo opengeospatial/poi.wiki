@@ -34,3 +34,5 @@ Note: If you have an authoritative source for a term, by all means, cite the sou
 Data Dictionary is generated as part of the standard. So, in order to get 100% consistency with use cases and requirements, "we" (Chuck) could generate a "flavor" of the data dictionary for this glossary.
 
 Points of Interest: see charter and the previous standard
+
+Perhaps also review the terms and definitions in the previous standard https://github.com/opengeospatial/poi/blob/main/21_049_Points_of_Interest_Spec/sections/clause_7_normative_text.adoc 
